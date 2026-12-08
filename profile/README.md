@@ -9,7 +9,8 @@ Self-hosted tools for your homelab – built and maintained in Germany. The inte
 | | |
 |---|---|
 | **[Nodvard Deck](https://github.com/nodvard/deck)** | Homelab dashboard: servers, Docker containers, Proxmox VMs and backups in one place, set up entirely in the web interface. Includes **Nodvard Shield** (antivirus and update center for your servers). Runs on Raspberry Pi and x86. *Public beta.* |
-| **[Nodvard Dock](https://github.com/nodvard/dock)** | Lean edition with only the Docker part of Deck: containers and Compose stacks on all your servers, agentless over SSH, moves stacks from Portainer CE in one click. *Public beta.* |
+| **[Nodvard Dock](https://github.com/nodvard/dock)** | Lean edition with only the Docker part of Deck: containers and Compose stacks on all your servers, agentless over SSH, takes over existing Compose stacks. *Public beta.* |
+| **[Nodvard Scripts](https://nodvard.com/scripts/)** | Install scripts for Proxmox VE (LXC with Docker Compose) and Docker Compose. Every app page shows the command, requirements, checksum and the date of its last real test. |
 
 <p>
   <img src="https://nodvard.com/assets/img/docker.webp" alt="Docker containers of all servers in Nodvard Deck" width="360">
@@ -18,7 +19,7 @@ Self-hosted tools for your homelab – built and maintained in Germany. The inte
 
 <sub>Screenshots with demo data.</sub>
 
-On the roadmap: **Nodvard Link** (open interface for other tools) and an Android app.
+Also in the works: **Nodvard Link**, an Android app for Deck.
 
 ### Get started
 
